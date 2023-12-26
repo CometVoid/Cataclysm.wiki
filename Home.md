@@ -1,3 +1,0 @@
-[[Talents]]
-[[Rules]]
-[[Items]]
