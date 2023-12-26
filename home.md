@@ -1,6 +1,4 @@
 # Talents
-
-
 ## Tier 1
 - [[All-Terrain Driver]]
 - [[Apothecary]]
@@ -432,3 +430,11 @@
 - [[Web Of Knowledge]]
 - [[Whirlwind]]
 - [[Zealous Fire]]
+
+# Items
+- **[[Armor]]**
+- **[[Attachments & Hardpoints]]**
+- **[[Gear]]**
+- **[[Magical Impliments]]**
+- [[Simple Weapon Profiles]]
+- **[[Weapons]]**
