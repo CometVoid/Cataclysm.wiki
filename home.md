@@ -1,4 +1,7 @@
-# Tier 1
+# Talents
+
+
+## Tier 1
 - [[All-Terrain Driver]]
 - [[Apothecary]]
 - [[Attack Spell]]
@@ -64,7 +67,7 @@
 - [[Tumble]]
 - [[Unremarkable]]
 
-# Tier 2
+## Tier 2
 - [[Adventurer]]
 - [[Alchemical Aptitude]]
 - [[Animal Expertise]]
@@ -170,7 +173,7 @@
 - [[Well Read]]
 - [[Wraithbane]]
 
-# Tier 3
+## Tier 3
 - [[Ambush]]
 - [[Applied Research]]
 - [[Armor Master]]
@@ -289,7 +292,7 @@
 - [[Valuable Facts]]
 - [[Well-Rounded]]
 
-# Tier 4
+## Tier 4
 - [[A Step Ahead]]
 - [[Analyze Data]]
 - [[Armor Master (Improved)]]
@@ -379,7 +382,7 @@
 - [[Weak Foundation]]
 - [[Your Owe Me One (Improved)]]
 
-# Tier 5
+## Tier 5
 - [[Altered Deal]]
 - [[Armor Master (Supreme)]]
 - [[Baleful Gaze]]
