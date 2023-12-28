@@ -2,7 +2,7 @@
 
 %% Begin Waypoint %%
 - [[Chainmail]]
-- [[Concealing Robes]]
+- [[Concealing Cloak]]
 - [[Sturdy Clothes]]
 
 %% End Waypoint %%

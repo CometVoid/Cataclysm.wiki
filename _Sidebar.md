@@ -12,3 +12,10 @@
 - **[[Magical Impliments]]**
 - [[Simple Weapon Profiles]]
 - **[[Weapons]]**
+# Species
+- [[Faun'in]]
+- [[Hy'in]]
+- [[Ush'in]]
+- [[Av'in]]
+- [[Flor'in]]
+- [[Ness'in]]
