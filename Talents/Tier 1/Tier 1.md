@@ -11,7 +11,6 @@
 - [[Bullrush]]
 - [[Call 'Em]]
 - [[Challenge]]
-- [[Channel]]
 - [[Clever Retort]]
 - [[Commander]]
 - [[Companion]]
@@ -28,6 +27,7 @@
 - [[Dungeoneer]]
 - [[Durable]]
 - [[Extra Ammo]]
+- [[Feint]]
 - [[Finesse]]
 - [[Forager]]
 - [[Grit]]
@@ -62,7 +62,6 @@
 - [[Surgeon]]
 - [[Swift]]
 - [[Toughened]]
-- [[True Aim]]
 - [[Tumble]]
 - [[Unremarkable]]
 

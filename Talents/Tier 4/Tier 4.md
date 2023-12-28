@@ -32,7 +32,6 @@
 - [[Double-Talk]]
 - [[Elementary]]
 - [[Enduring]]
-- [[Familiar (Improved)]]
 - [[Field Commander (Improved)]]
 - [[Formation Tactics (Improved)]]
 - [[Fortune Favors the Bold]]

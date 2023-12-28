@@ -1,10 +1,15 @@
 I've rebalanced and simplified crafting from the overpowered hellscape that was crafting in star wars. So here's how to craft in Cataclysm! Crafting something in cataclysm is now far simpler!
 
-# How to craft anything in 3 easy steps
+Simplified crafting rules will cover most of the things you want to craft. In effect, they can be boiled down to "Just ask for the difficulty and roll"
+
+There is also advanced crafting rules, which I've made as more of a guideline for me. The advanced rules are also more adaptable and allow me to do things like have players commission items from NPCs
+# Simple Crafting
+### How to craft anything in 3 easy steps
 
 - **Step 1:** Think of what you want to craft (it doesn't need to exist already)
 - **Step 2:** Ask for the difficulty
 - **Step 3:** Roll the check!
+
 
 Yes, it's really that simple! Tables are hard to make, and hard to balance, whilst this is much easier, for everyone, and fits in with how everything else in genesys is done.
 
@@ -13,7 +18,7 @@ For reference, something equivalent to most of the weapons listed as items would
 Crafting item attachments also work the same way.
 
 If crafting something would be too difficult, you can try adding negative modifiers like cumbersome, unwieldy, or inaccurate.
-# But what about advantages and triumphs?
+### But what about advantages and triumphs?
 
 Advantages can be spent to increase qualities and stats that are already on the weapon even further, to reduce the resource or time cost of crafting, or add qualities such as superior, accurate, or reinforced.
 
@@ -30,6 +35,12 @@ And you rolled 4 advantages and a triumph.
 
 You could use the triumph to add the **superior** quality (making checks with the weapon roll a guaranteed advantage), then spend the spend the advantages to reduce the encumbrance of the weapon to 2, maybe flavouring it as discovering how to use the gas from the gunpowder to cycle the weapon instead of just steam?
 
-# You forgot threats and despairs!
+### You forgot threats and despairs!
 
 Nuh uh! If you roll threats and despairs, then I as the gm pick negative modifiers for your weapons. Maybe it's heavier or more expensive than expected, maybe the armor has a weakpoint that can make it fall apart if hit, or maybe with a despair, it could simply be **Inferior** (gaurenteed threat on checks)
+
+
+# Advanced Crafting
+### Summary
+
+Advanced crafting is a more structured way to craft items, and also how most NPC items will have been made. The only real difference between advanced crafting a simple crafting is using a Spreadsheet to determine difficulty, and how to spend advantages

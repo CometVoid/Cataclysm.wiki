@@ -1,13 +1,6 @@
 # Talents Overview
 
 %% Begin Waypoint %%
-- [[README]]
-- **Removed**
-	- [[Animal Companion (old)]]
-	- [[Familiar (old)]]
-	- [[Familiar (Supreme) (old)]]
-	- [[Harass (old)]]
-	- [[Menace]]
 - [[Talent Template]]
 - **[[Tier 1]]**
 - **[[Tier 2]]**
