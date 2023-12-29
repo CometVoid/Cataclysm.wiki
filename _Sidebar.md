@@ -10,7 +10,6 @@
 - **[[Attachments & Hardpoints]]**
 - **[[Gear]]**
 - **[[Magical Impliments]]**
-- [[Simple Weapon Profiles]]
 - **[[Weapons]]**
 # Species
 - [[Faun'in]]
