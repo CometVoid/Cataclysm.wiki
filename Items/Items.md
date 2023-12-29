@@ -5,7 +5,6 @@
 - **[[Attachments & Hardpoints]]**
 - **[[Gear]]**
 - **[[Magical Impliments]]**
-- [[Simple Weapon Profiles]]
 - **[[Weapons]]**
 
 %% End Waypoint %%
