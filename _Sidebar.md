@@ -18,3 +18,6 @@
 - [[Av'in]]
 - [[Flor'in]]
 - [[Ness'in]]
+# Rules
+- [[core rulebook.pdf]]
+- [[Crafting]]

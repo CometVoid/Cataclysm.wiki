@@ -40,7 +40,7 @@ You could use the triumph to add the **superior** quality (making checks with th
 Nuh uh! If you roll threats and despairs, then I as the gm pick negative modifiers for your weapons. Maybe it's heavier or more expensive than expected, maybe the armor has a weakpoint that can make it fall apart if hit, or maybe with a despair, it could simply be **Inferior** (gaurenteed threat on checks)
 
 
-# Advanced Crafting
+# Advanced Crafting (unfinished)
 ### Summary
 
 Advanced crafting is a more structured way to craft items, and also how most NPC items will have been made. The only real difference between advanced crafting a simple crafting is using a Spreadsheet to determine difficulty, and how to spend advantages
